@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "fwdfhLSza8mW6l6O7tz5Iq0UOKrrm5EpjCTeGy3PnNU=",
+  "Source": "SkillInventory",
+  "BasePath": "_content/SkillInventory",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

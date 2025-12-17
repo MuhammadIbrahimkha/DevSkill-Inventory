@@ -1,0 +1,6 @@
+@SkillInventory_HostAddress = http://localhost:5015
+
+GET {{SkillInventory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
